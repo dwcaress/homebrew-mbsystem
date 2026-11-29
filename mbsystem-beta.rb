@@ -33,6 +33,7 @@ class MbsystemBeta < Formula
         -DmacosUseMbMesa=ON
         -DMBMESA_PREFIX=#{Formula["mb-mesa"].opt_prefix}
         -DMBMESAGLU_PREFIX=#{Formula["mb-mesa-glu"].opt_prefix}
+        -DbuildQt6Tools=ON
       ]
 
       # Enable Qt/VTK tools
