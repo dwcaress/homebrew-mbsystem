@@ -1,8 +1,8 @@
 class Mbsystem < Formula
   desc "MB-System seafloor mapping software (Homebrew formula for beta test distributions)"
   homepage "https://www.mbari.org/technology/mb-system/"
-  url "https://github.com/dwcaress/MB-System/archive/refs/tags/5.8.3beta31.tar.gz"
-  sha256 "e46bab86abaf65c67997d77a77b418930bf1190b65f681b7c35d40d92cb19d16"
+  url "https://github.com/dwcaress/MB-System/archive/refs/tags/5.8.3beta32.tar.gz"
+  sha256 "d96554a9514436eaa750426865157c00ccfa51c635fee4de59d8f610cac04dba"
   license "GPL-3.0-or-later"
   head "https://github.com/dwcaress/MB-System.git", branch: "master"
 
