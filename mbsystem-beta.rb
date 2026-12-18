@@ -22,7 +22,6 @@ class MbsystemBeta < Formula
   depends_on "dwcaress/mbsystem/mb-mesa-glu"
   depends_on "opencv"
   depends_on "qt@6"
-  depends_on "vtk"
 
   def install
     # Set up build directory
@@ -36,21 +35,8 @@ class MbsystemBeta < Formula
         -DbuildQt6Tools=ON
       ]
 
-      # Enable Qt/VTK tools
-      # args << "-DbuildQt=ON"
-
       # Configure Qt6 paths
       # args << "-DQt6_DIR=#{Formula["qt@6"].opt_lib}/cmake/Qt6"
-
-      # Configure VTK paths
-      # args << "-DVTK_DIR=#{Formula["vtk"].opt_lib}/cmake/vtk"
-
-      # Enable VTK modules with Qt GUI support
-      # args << "-DVTK_QT_VERSION=6"
-      # args << "-DVTK_GROUP_ENABLE_Qt=YES"
-      # args << "-DVTK_MODULE_ENABLE_VTK_GUISupportQt=YES"
-      # args << "-DVTK_MODULE_ENABLE_VTK_ViewsQt=YES"
-      # args << "-DVTK_MODULE_ENABLE_VTK_GUISupportQtQuick=YES"
 
       system "cmake", *args, *std_cmake_args, ".."
       system "make"
